@@ -1,2 +1,2 @@
 pandas
-cognite-sdk
+cognite-sdk < 8.0
